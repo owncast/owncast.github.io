@@ -198,8 +198,10 @@ jobs:
           locales=$(node -e "const m=require('fs').readFileSync('docusaurus.config.ts','utf8').match(/locales:\s*\[([^\]]*)\]/)[1];console.log([...m.matchAll(/'([^']+)'/g)].map(x=>x[1]).join(' '))")
           echo "Building locales: $locales"
           npx docusaurus build --locale en --out-dir build
-          # Released Owncast servers consume this legacy JSON Feed path.
-          cp build/news/feed.json build/news/index.json
+          # Released Owncast servers consume this legacy JSON Feed path and
+          # prepend https://owncast.online to each item url, so it must be a
+          # site-relative path (owncast/owncast#5271). feed.json stays absolute.
+          jq '.items |= map(.url |= sub("^https?://[^/]+"; ""))' build/news/feed.json > build/news/index.json
           localized=()
           for l in $locales; do
             if [ "$l" != "en" ]; then
