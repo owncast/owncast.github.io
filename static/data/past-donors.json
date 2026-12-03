@@ -503,5 +503,10 @@
     "login": "Benoît",
     "avatar_url": null,
     "html_url": "https://opencollective.com/benoit6"
+  },
+  {
+    "login": "Guest",
+    "avatar_url": null,
+    "html_url": "https://opencollective.com/guest-aa8ac994"
   }
 ]
