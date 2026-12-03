@@ -1,7 +1,7 @@
 [
   {
     "login": "Brother Soul",
-    "avatar_url": "/images/avatars/brother-soul.webp",
+    "avatar_url": "https://images.opencollective.com/brother-soul/d29d24b/avatar.png",
     "html_url": "https://opencollective.com/brother-soul"
   },
   {
@@ -11,12 +11,12 @@
   },
   {
     "login": "Coraline Ada Ehmke",
-    "avatar_url": "/images/avatars/coraline-ada-ehmke.webp",
+    "avatar_url": "https://images.opencollective.com/coraline-ada-ehmke/9202099/avatar.png",
     "html_url": "https://opencollective.com/coraline-ada-ehmke"
   },
   {
     "login": "decibyte",
-    "avatar_url": "https://www.gravatar.com/avatar/82f96fa2a31a9665f7d4e863c074766a?default=404",
+    "avatar_url": "https://images.opencollective.com/decibyte/81dd9a5/avatar.png",
     "html_url": "https://opencollective.com/decibyte"
   },
   {
@@ -26,7 +26,7 @@
   },
   {
     "login": "Didier Malenfant",
-    "avatar_url": "/images/avatars/didier-malenfant.webp",
+    "avatar_url": "https://images.opencollective.com/didier-malenfant/f485a4c/avatar.png",
     "html_url": "https://opencollective.com/didier-malenfant"
   },
   {
@@ -36,17 +36,17 @@
   },
   {
     "login": "Flaki",
-    "avatar_url": "/images/avatars/flaki.webp",
+    "avatar_url": "https://images.opencollective.com/flaki/b69dfaa/avatar.png",
     "html_url": "https://opencollective.com/flaki"
   },
   {
     "login": "Gabe Kangas",
-    "avatar_url": "/images/avatars/gabe-kangas.webp",
+    "avatar_url": "https://images.opencollective.com/gabe-kangas/00719c8/avatar.png",
     "html_url": "https://opencollective.com/gabe-kangas"
   },
   {
     "login": "GitHub Sponsors",
-    "avatar_url": "/images/avatars/github-sponsors.webp",
+    "avatar_url": "https://images.opencollective.com/github-sponsors/dc0ae97/logo.png",
     "html_url": "https://opencollective.com/github-sponsors"
   },
   {
@@ -71,112 +71,107 @@
   },
   {
     "login": "Heongle",
-    "avatar_url": "/images/avatars/heongle.webp",
+    "avatar_url": "https://images.opencollective.com/heongle/183965e/avatar.png",
     "html_url": "https://opencollective.com/heongle"
   },
   {
     "login": "Incognito",
     "avatar_url": "/images/owncat-head-gray.svg",
-    "html_url": "https://opencollective.com/incognito-3b4cd5c7"
-  },
-  {
-    "login": "Incognito",
-    "avatar_url": "/images/owncat-head-white-pink.svg",
     "html_url": "https://opencollective.com/user-5bdb86e0"
   },
   {
     "login": "Incognito",
-    "avatar_url": "/images/owncat-head-brown-green.svg",
+    "avatar_url": "/images/owncat-head-white-pink.svg",
     "html_url": "https://opencollective.com/user-300b25ef"
   },
   {
     "login": "inpc",
-    "avatar_url": "/images/owncat-head-black.svg",
+    "avatar_url": "/images/owncat-head-brown-green.svg",
     "html_url": "https://opencollective.com/inpc"
   },
   {
     "login": "Jennie",
-    "avatar_url": "/images/owncat-head-ginger-blue.svg",
+    "avatar_url": "/images/owncat-head-black.svg",
     "html_url": "https://opencollective.com/guest-f6f2ac74"
   },
   {
     "login": "jmorahan",
-    "avatar_url": "/images/avatars/jmorahan.webp",
+    "avatar_url": "https://images.opencollective.com/jmorahan/077ce88/avatar.png",
     "html_url": "https://opencollective.com/jmorahan"
   },
   {
     "login": "Joel Bradshaw",
-    "avatar_url": "/images/avatars/joel-bradshaw.webp",
+    "avatar_url": "https://images.opencollective.com/joel-bradshaw/50b4329/avatar.png",
     "html_url": "https://opencollective.com/joel-bradshaw"
   },
   {
     "login": "Kelly Quan",
-    "avatar_url": "/images/owncat-head-siamese.svg",
+    "avatar_url": "/images/owncat-head-ginger-blue.svg",
     "html_url": "https://opencollective.com/guest-30b60f80"
   },
   {
     "login": "Loonie and Scooty",
-    "avatar_url": "/images/owncat-head-gray-teal.svg",
+    "avatar_url": "/images/owncat-head-siamese.svg",
     "html_url": "https://opencollective.com/guest-9d8ae4ca"
   },
   {
     "login": "Luka Prinčič",
-    "avatar_url": "/images/owncat-head-cream.svg",
+    "avatar_url": "/images/owncat-head-gray-teal.svg",
     "html_url": "https://opencollective.com/luka-princic"
   },
   {
     "login": "Lyrilith",
-    "avatar_url": "/images/owncat-head-black-red.svg",
+    "avatar_url": "/images/owncat-head-cream.svg",
     "html_url": "https://opencollective.com/guest-c887d5c3"
   },
   {
     "login": "N-iX Ltd",
-    "avatar_url": "/images/avatars/n-ix-ltd.webp",
+    "avatar_url": "https://images.opencollective.com/n-ix-ltd/575a7a5/logo.png",
     "html_url": "https://opencollective.com/n-ix-ltd"
   },
   {
     "login": "nebunez",
-    "avatar_url": "/images/avatars/nebunez.webp",
+    "avatar_url": "https://images.opencollective.com/nebunez/e1db551/avatar.png",
     "html_url": "https://opencollective.com/nebunez"
   },
   {
     "login": "Oskar",
-    "avatar_url": "/images/owncat-head-tuxedo.svg",
+    "avatar_url": "/images/owncat-head-black-red.svg",
     "html_url": "https://opencollective.com/oskar-5f326b1d"
   },
   {
     "login": "Paul Lindner",
-    "avatar_url": "/images/avatars/paul-lindner.webp",
+    "avatar_url": "https://images.opencollective.com/lindner/db4400e/avatar.png",
     "html_url": "https://opencollective.com/lindner"
   },
   {
     "login": "Rick",
-    "avatar_url": "/images/owncat-head-white-blue.svg",
+    "avatar_url": "/images/owncat-head-tuxedo.svg",
     "html_url": "https://opencollective.com/patrick-materla"
   },
   {
     "login": "schenkl",
-    "avatar_url": "/images/owncat-head-ginger-green.svg",
+    "avatar_url": "/images/owncat-head-white-blue.svg",
     "html_url": "https://opencollective.com/guest-8fa188d4"
   },
   {
     "login": "sknob",
-    "avatar_url": "/images/owncat-head-brown.svg",
+    "avatar_url": "/images/owncat-head-ginger-green.svg",
     "html_url": "https://opencollective.com/sknob"
   },
   {
     "login": "tedmyoung",
-    "avatar_url": "/images/avatars/tedmyoung.webp",
+    "avatar_url": "https://images.opencollective.com/jitterted/c6d8212/avatar.png",
     "html_url": "https://opencollective.com/jitterted"
   },
   {
     "login": "Tom",
-    "avatar_url": "/images/avatars/tom.webp",
+    "avatar_url": "https://images.opencollective.com/tom31/3d398f5/avatar.png",
     "html_url": "https://opencollective.com/tom31"
   },
   {
     "login": "Walter Ebert",
-    "avatar_url": "/images/avatars/walter-ebert.webp",
+    "avatar_url": "https://images.opencollective.com/walterebert/aafa8af/avatar.png",
     "html_url": "https://opencollective.com/walterebert"
   }
 ]
