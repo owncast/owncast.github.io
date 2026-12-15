@@ -1,14 +1,14 @@
 const { cached, ONE_HOUR } = require('../build-cache');
 
-const V2_ENDPOINT = 'https://api.opencollective.com/graphql/v2';
-const V1_ENDPOINT = 'https://api.opencollective.com/graphql/v1';
+const ENDPOINT = 'https://api.opencollective.com/graphql/v2';
 
-const V2_QUERY = `
+const QUERY = `
   query PublicCollectiveFunding($slug: String!) {
     account(slug: $slug) {
       id
       slug
       currency
+      settings
       stats {
         balance { value currency }
         yearlyBudget { value currency }
@@ -28,14 +28,6 @@ const V2_QUERY = `
           }
         }
       }
-    }
-  }
-`;
-
-const V1_GOALS_QUERY = `
-  query PublicCollectiveFundingGoals($slug: String!) {
-    Collective(slug: $slug) {
-      settings
     }
   }
 `;
@@ -234,19 +226,11 @@ module.exports = function owncastFundingPlugin(_context, options = {}) {
     async contentLoaded({ actions }) {
       try {
         const data = await cached(`owncast-funding-${slug.replace(/[^a-zA-Z0-9_-]/g, '_')}`, ONE_HOUR, async () => {
-          const [v2Data, v1Data] = await Promise.all([
-            fetchGraphql(V2_ENDPOINT, V2_QUERY, slug),
-            fetchGraphql(V1_ENDPOINT, V1_GOALS_QUERY, slug),
-          ]);
-          const account = v2Data.account;
+          const { account } = await fetchGraphql(ENDPOINT, QUERY, slug);
           if (!account || typeof account !== 'object') {
             throw new Error(`Open Collective account not found: ${slug}`);
           }
-          if (!v1Data.Collective || typeof v1Data.Collective !== 'object') {
-            throw new Error(`Open Collective goals were not returned for ${slug}`);
-          }
-          const settings = v1Data.Collective.settings;
-          return normalizeFundingData(account, settings, new Date().toISOString());
+          return normalizeFundingData(account, account.settings, new Date().toISOString());
         });
         actions.setGlobalData(data);
         console.log(`[owncast-funding] Loaded public funding data for ${slug}`);
