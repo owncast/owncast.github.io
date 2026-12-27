@@ -198,5 +198,10 @@
     "login": "Arcden",
     "avatar_url": "https://images.opencollective.com/arcden/3677023/avatar.png",
     "html_url": "https://opencollective.com/arcden"
+  },
+  {
+    "login": "Guest",
+    "avatar_url": null,
+    "html_url": "https://opencollective.com/guest-ebc3f245"
   }
 ]
