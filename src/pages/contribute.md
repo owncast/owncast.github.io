@@ -83,8 +83,8 @@ Our web stack is nothing super crazy. And anybody who's interested in, or famili
 Some of our frontend stack:
 
 - React
-- Javascript
-- Websockets
+- JavaScript
+- WebSockets
 - Ant Design components
 - VideoJS
 - Next.js
@@ -103,9 +103,9 @@ Every member of the Owncast team is constantly learning more about how to best b
 Here's our backend stack and protocols:
 
 - Go
-- Sqlite
+- SQLite
 - ActivityPub
-- Websockets
+- WebSockets
 - HLS video
 - ffmpeg
 
