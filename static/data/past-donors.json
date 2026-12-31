@@ -235,6 +235,11 @@
     "html_url": "https://opencollective.com/guest-78ad01d4"
   },
   {
+    "login": "Rick",
+    "avatar_url": null,
+    "html_url": "https://opencollective.com/patrick-materla"
+  },
+  {
     "login": "LoftyPancake",
     "avatar_url": null,
     "html_url": "https://opencollective.com/user-e27f435c"
@@ -503,5 +508,25 @@
     "login": "Guest",
     "avatar_url": null,
     "html_url": "https://opencollective.com/guest-4ef35323"
+  },
+  {
+    "login": "Guest",
+    "avatar_url": null,
+    "html_url": "https://opencollective.com/guest-9b24c6c4"
+  },
+  {
+    "login": "tedmyoung",
+    "avatar_url": "https://images.opencollective.com/jitterted/c6d8212/avatar.png",
+    "html_url": "https://opencollective.com/jitterted"
+  },
+  {
+    "login": "sknob",
+    "avatar_url": null,
+    "html_url": "https://opencollective.com/sknob"
+  },
+  {
+    "login": "Incognito",
+    "avatar_url": null,
+    "html_url": "https://opencollective.com/user-300b25ef"
   }
 ]
